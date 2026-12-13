@@ -12,4 +12,4 @@ ENV DATA_DIR=/tmp/data
 
 EXPOSE 8501
 
-CMD sh -c 'streamlit run ui.py --server.port=${PORT:-8501} --server.address=0.0.0.0 --server.headless=true'
+CMD sh -c 'python -m streamlit run ui.py --server.port=${PORT:-8501} --server.address=0.0.0.0 --server.headless=true'
